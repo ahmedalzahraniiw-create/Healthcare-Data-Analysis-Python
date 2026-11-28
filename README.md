@@ -63,3 +63,8 @@ This project was completed collaboratively as part of our university coursework.
 We worked together to explore the datasets, analyze the information, and visualize the results.
 
 This project helped us gain practical experience in Python and Data Science.
+## Data Visualization
+
+The chart below compares the number of intoxication cases across 20 health regions in Saudi Arabia.
+
+![Healthcare Data Analysis Chart](DS231_.png)
